@@ -62,7 +62,7 @@
       var d = JSON.parse(t);
       if (d.name) document.getElementById("name").textContent = String(d.name).substring(0, 24);
       var n = (d.entries || []).length, r = (d.research || []).length;
-      document.getElementById("details").textContent = n + " Gebäude · " + r + " Forschungen";
+      document.getElementById("details").textContent = n + " Gebäude · " + r + (r === 1 ? " Forschung" : " Forschungen");
     }).catch(function () {});
   } catch (e) {}
 })();
